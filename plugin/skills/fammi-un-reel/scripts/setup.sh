@@ -4,7 +4,7 @@
 #   sh setup.sh controlla  solo il controllo, non scarica niente
 # Librerie pubbliche usate (scaricate dai loro GitHub, non copiate qui):
 #   Lemo-Opuscar (MIT / CC BY 4.0)   https://github.com/lemomo-ai/lemo-opuscar        → render, campionatore musicale
-#   opus-sound-layer (MIT, suoni CC0) https://github.com/Bodila51/opus-sound-layer    → suoni veri sul fotogramma
+#   opus-sound-layer (MIT, suoni CC0) copia dentro il plugin (vendor/), l'originale non e' piu' su GitHub → suoni veri sul fotogramma
 #   motionmaxxing (Apache-2.0)        https://github.com/Tejashmakwana/motionmaxxing  → controlli del video finito
 # Cartelle: variabili LIB / SL / MM se gia' impostate, altrimenti cartelle esistenti trovate, altrimenti nella home.
 set -e
@@ -49,8 +49,11 @@ echo "✓ Lemo-Opuscar: $LIB"
 
 # --- 3. opus-sound-layer + libreria di suoni CC0 ---
 SL=${SL:-$(trova "$HOME/opus-sound-layer" "$HOME/strumenti-esterni/opus-sound-layer")}
-[ -d "$SL/.git" ] || git clone --quiet --depth 1 https://github.com/Bodila51/opus-sound-layer.git "$SL"
-git -C "$SL" pull --quiet --ff-only 2>/dev/null || true
+# il repository originale (Bodila51) non esiste piu': il codice (MIT) e' copiato nel plugin
+QUI=$(cd "$(dirname "$0")" && pwd)
+if [ ! -f "$SL/scripts/sfx.py" ]; then
+  mkdir -p "$SL" && cp -R "$QUI/../vendor/opus-sound-layer/." "$SL/"
+fi
 if [ ! -f "$SL/audio/kit/catalog.json" ]; then
   echo "↓ costruisco la libreria di suoni (qualche minuto, una volta sola)"
   (cd "$SL" && uv run scripts/sfx.py kit)

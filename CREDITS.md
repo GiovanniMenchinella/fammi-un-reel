@@ -7,7 +7,7 @@ Le librerie qui sotto NON sono copiate nel repository: `setup.sh` le scarica dai
   Codice e guide: MIT. Film dimostrativi e fotogrammi: CC BY 4.0.
   I pacchetti `risograph`, `swiss-motion` e `ink-wash` partono dagli stili omonimi della libreria (motori adattati e modificati da Potrai).
   I film che fai con la libreria sono tuoi. Non riusare le tre tracce voce escluse dalla loro licenza (Game Show Flat, Paper-cut Lightbox, Broadcast News Package).
-- **opus-sound-layer** di Bodila51 — https://github.com/Bodila51/opus-sound-layer — codice MIT; i suoni scaricati sono CC0 (Kenney, Freesound), elenco completo in `audio/kit/CREDITS.md`.
+- **opus-sound-layer** di Bodila51 — codice MIT, copiato in `plugin/skills/fammi-un-reel/vendor/opus-sound-layer` perché l'originale non è più su GitHub; i suoni scaricati sono CC0 (Kenney, Freesound), elenco completo in `audio/kit/CREDITS.md`.
 - **motionmaxxing** di Tejashmakwana — https://github.com/Tejashmakwana/motionmaxxing — Apache-2.0 (controlli del video finito).
 - **Caratteri**: Jost, Bricolage Grotesque, Inter Tight, Cormorant (SIL Open Font License, testo della licenza accanto a ogni file).
 - **Suoni d'ambiente** in `pacchetti/ink-wash/audio/amb/`: registrazioni Freesound CC0 (dettagli nel CREDITS del pacchetto).
