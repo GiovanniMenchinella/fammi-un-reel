@@ -360,6 +360,12 @@ def build_library(manifest, out):
                 if not f.startswith("own-"): os.remove(os.path.join(d, f))
     zpath_of = lambda pack: os.path.join(raw_dir, os.path.basename(pack["url"]))
     raw_of = lambda it: os.path.join(raw_dir, "freesound", f"{it['id']}.mp3")
+    # kenney.nl blocca i download automatici: i pacchetti (CC0) sono copiati in packs/ accanto agli script
+    local_packs = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "packs")
+    for p in lib.get("packs", []):
+        src, dst = os.path.join(local_packs, os.path.basename(p["url"])), zpath_of(p)
+        if os.path.isfile(src) and not (os.path.isfile(dst) and zipfile.is_zipfile(dst)):
+            os.makedirs(os.path.dirname(dst), exist_ok=True); shutil.copyfile(src, dst)
     failed = fetch_all([(p["url"], zpath_of(p)) for p in lib.get("packs", [])] +
                        [(it["url"], raw_of(it)) for it in lib.get("freesound", [])])
     for pack in lib.get("packs", []):

@@ -51,10 +51,8 @@ echo "✓ Lemo-Opuscar: $LIB"
 SL=${SL:-$(trova "$HOME/opus-sound-layer" "$HOME/strumenti-esterni/opus-sound-layer")}
 # il repository originale (Bodila51) non esiste piu': il codice (MIT) e' copiato nel plugin
 QUI=$(cd "$(dirname "$0")" && pwd)
-if [ ! -f "$SL/scripts/sfx.py" ]; then
-  mkdir -p "$SL" && cp -R "$QUI/../vendor/opus-sound-layer/." "$SL/"
-fi
-if [ ! -f "$SL/audio/kit/catalog.json" ]; then
+mkdir -p "$SL" && cp -R "$QUI/../vendor/opus-sound-layer/." "$SL/"   # codice + pacchetti Kenney sempre aggiornati
+if [ ! -f "$SL/audio/kit/catalog.json" ] || ! grep -q 'kenney-' "$SL/audio/kit/catalog.json"; then
   echo "↓ costruisco la libreria di suoni (qualche minuto, una volta sola)"
   (cd "$SL" && uv run scripts/sfx.py kit)
 fi
