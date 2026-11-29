@@ -1,6 +1,6 @@
 ---
 name: fammi-un-reel
-description: Produce un reel/short/pubblicità verticale 1080×1920 fatto interamente in codice, in uno dei 66 stili della libreria Lemo-Opuscar (3 pronti: risografia, Swiss motion, inchiostro; 63 su misura), col metodo Potrai servito passo per passo dal server Potrai, voce con la chiave ElevenLabs dell'utente, suoni veri CC0 sul fotogramma esatto e controlli automatici prima di consegnare. Usala ogni volta che l'utente dice "fammi un reel", "reel animato", "video animato", "short in stile X", "pubblicità animata", "motion graphic", "rifai questo copione in stile …", anche senza nominare la skill, e quando dice "installa fammi-un-reel". NON per tagliare clip da video lunghi né per video generati con l'AI.
+description: Produce un reel/short/pubblicità verticale 1080×1920 fatto interamente in codice, in uno dei 99 stili della libreria Lemo-Opuscar (3 pronti: risografia, Swiss motion, inchiostro; 96 su misura), col metodo Potrai servito passo per passo dal server Potrai, voce con la chiave ElevenLabs dell'utente, suoni veri CC0 sul fotogramma esatto e controlli automatici prima di consegnare. Usala ogni volta che l'utente dice "fammi un reel", "reel animato", "video animato", "short in stile X", "pubblicità animata", "motion graphic", "rifai questo copione in stile …", anche senza nominare la skill, e quando dice "installa fammi-un-reel". NON per tagliare clip da video lunghi né per video generati con l'AI.
 ---
 
 # Fammi un reel

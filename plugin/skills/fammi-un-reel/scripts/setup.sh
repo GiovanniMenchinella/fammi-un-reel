@@ -3,7 +3,7 @@
 #   sh setup.sh            controlla gli strumenti, scarica le librerie, installa i pacchetti, scrive ~/.fammi-un-reel/percorsi.sh
 #   sh setup.sh controlla  solo il controllo, non scarica niente
 # Librerie pubbliche usate (scaricate dai loro GitHub, non copiate qui):
-#   Lemo-Opuscar (MIT / CC BY 4.0)   https://github.com/lemomo-ai/lemo-opuscar        → render, campionatore musicale, STYLE.md dei 66 stili
+#   Lemo-Opuscar (MIT / CC BY 4.0 / guide CC BY-NC 4.0) https://github.com/lemomo-ai/lemo-opuscar → render, campionatore musicale, STYLE.md dei 99 stili
 #   opus-sound-layer (MIT, suoni CC0) copia dentro il plugin (vendor/), l'originale non e' piu' su GitHub → suoni veri sul fotogramma
 #   motionmaxxing (Apache-2.0)        https://github.com/Tejashmakwana/motionmaxxing  → controlli del video finito
 # Cartelle: variabili LIB / SL / MM se gia' impostate, altrimenti cartelle esistenti trovate, altrimenti nella home.

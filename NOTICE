@@ -8,7 +8,10 @@ The required notices follow.
 Lemo-Opuscar — https://github.com/lemomo-ai/lemo-opuscar
 The style packages in plugin/skills/fammi-un-reel/pacchetti/ (risograph,
 swiss-motion, ink-wash) are adapted and modified from the homonymous styles
-of Lemo-Opuscar. Code and guides: MIT (below).
+of Lemo-Opuscar (code: MIT, below). Since version 2.0.0 (November 2026) the
+Lemo-Opuscar docs (guides, STYLE.md, DEMO.md, image prompts) are CC BY-NC 4.0
+(https://creativecommons.org/licenses/by-nc/4.0/) with LemoLab's additional
+permission for making your own films; none of them is included here.
 The other styles ("su misura") are not copied here: setup.sh downloads the
 library from its GitHub (guides, core/ and the STYLE.md of every style), and
 nuovo-reel.sh downloads the demo source code of the chosen style only (MIT).
