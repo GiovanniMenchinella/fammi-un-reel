@@ -1,0 +1,39 @@
+# Manuale del regista
+
+- Scegli UNA metafora: un oggetto o un mondo che regge tutto il reel. Ogni scena è un pezzo di quel mondo, mai un'illustrazione a parte.
+- La chiusura fa eco all'apertura: stesso oggetto, cambiato. È più piccola e più calma del momento forte. Finisce in movimento o su una quiete viva di 0,6-1,4 s.
+- Prima del quadro scrivi la convinzione: «Compra: lo spettatore …». Una frase, senza «e». Se togli la scena e non si perde nulla, tagliala.
+- Gancio nei primi 3 s. Il fotogramma 0 è già in movimento: niente logo, niente quadro vuoto.
+- Ogni scena ha quattro tempi: entra dall'oggetto della scena prima, azione principale su una parola, reazione secondaria, esce nell'oggetto della scena dopo.
+- Per ogni scena scrivi COSA SI MUOVE su tre piani: fondo (ambiente vivo), soggetto (azione), dettaglio (piccole reazioni). Un piano fermo è una scena incompleta.
+- Rileggi il copione e segna numeri, nomi astratti, nomi propri, contrasti («non», «invece», «prima/dopo»). Ognuno ha un'immagine: un numero diventa quantità fisica, un concetto un oggetto, un contrasto uno scambio sul posto.
+- Prova del muto: senza voce e senza testo, l'immagine racconta la stessa storia?
+- Scene da 3 a 7 s nei racconti, tagli ogni 0,3-2,3 s nel gancio. Per allungare aggiungi scene, non allungarle.
+- Taglia sul movimento, mai a riposo. Il taglio cade sulla parola che conta; l'immagine arriva 0-2 fotogrammi prima della parola.
+- Varia le inquadrature: largo, medio, stretto, dettaglio. Mai due quadri uguali di fila. Almeno quattro movimenti di camera diversi nel reel (spinta, tirata, carrellata, parallasse, cambio di fuoco).
+- Nel verticale il soggetto occupa il 60-85% della larghezza; nei momenti chiave almeno un terzo dell'altezza. Un solo protagonista per quadro, al massimo tre elementi.
+- Accelera verso il picco: scene sempre più corte (esempio 1,3 → 1,1 → 0,7 → 0,4 s), parole sempre più ravvicinate.
+- Un solo momento forte, al 60-75% della durata: lo scatto che qualcuno manderebbe a un amico. Lì metti la scala grande, la camera più forte, il suono più forte.
+- Al massimo un quarto delle scene ha importanza 3. Le altre sono piccole e veloci. La scala grande si spende una volta.
+- Un solo respiro voluto: 0,6-1,5 s subito prima del picco, con una cosa viva sul quadro e una ragione che sai dire.
+- Testo a schermo: una o due parole che contano, mai la frase della voce. Il resto lo porta l'immagine.
+- Parole intere a 2-4 fotogrammi di distanza nel gancio, 4-6 nei titoli, 8-12 quando segue la voce.
+- Tempo di lettura dopo l'entrata: lettere ÷ 15 + 1,5 s. Sottotitolo almeno 1,8 s e mai meno della battuta + 0,6 s. Mai sopra il soggetto.
+- Grandezze: titolo 7-11% dell'altezza, frase di supporto 5-7%, numero eroe 22-29% una volta sola.
+- Un colore d'accento con un solo significato, su un solo elemento per scena.
+- Ogni azione visibile ha un suono del suo materiale: carta, inchiostro, legno, metallo, stoffa.
+- Tre strati: ambiente, rumori legati alle azioni, musica. La musica scende sotto la voce (voce circa 10 dB sopra).
+- Almeno due silenzi prima della svolta o del picco. Il primo suono dopo il silenzio è il più importante.
+- Usa il suono come ponte almeno due volte: il suono della scena dopo entra prima del taglio, o quello della scena prima continua oltre.
+- Da uno a tre colpi forti messi a mano sul fotogramma esatto. Non un colpo su ogni battuta: lascia il tempo di vedere.
+- Errori da evitare:
+  - scene tutte della stessa durata ed energia;
+  - dissolvenze fra scene, finale sfumato al nero, logo che cresce da zero;
+  - quadro fermo «per far leggere» senza niente di vivo;
+  - soggetto piccolo, sul bordo, o colore sopra lo stesso colore;
+  - testo che ripete la voce, titoli battuti a macchina, impaginazione da presentazione (titolo a sinistra, immagine a destra);
+  - etichette negli angoli, contatori, numeri di capitolo, barre di avanzamento;
+  - la prima associazione del nome (razzo per «lancio», stella per «star»);
+  - numeri o prove inventati;
+  - lo stesso oggetto inchiodato nello stesso punto per tre o più scene;
+  - un rimbalzo su ogni comparsa: ne è ammesso uno visibile in tutto il reel.

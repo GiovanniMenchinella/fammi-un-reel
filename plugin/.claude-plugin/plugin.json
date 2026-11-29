@@ -1,8 +1,11 @@
 {
   "name": "fammi-un-reel",
-  "version": "0.3.0",
-  "description": "Reel e pubblicità verticali animati, fatti interamente in codice, in tanti stili: la tua Claude scrive, disegna, monta e controlla. In più: trascrivi i video del Feed con Whisper sul tuo computer.",
-  "author": { "name": "Potrai", "url": "https://www.potrai.com" },
+  "version": "0.4.0",
+  "description": "Reel e pubblicità verticali animati, fatti interamente in codice, in tanti stili: la tua Claude scrive (metodo completo di Kallaway per idea, gancio e copione), disegna, monta e controlla. Il metodo è tutto nel plugin. In più: trascrivi i video del Feed con Whisper sul tuo computer.",
+  "author": {
+    "name": "Potrai",
+    "url": "https://www.potrai.com"
+  },
   "homepage": "https://www.potrai.com",
   "license": "MIT"
 }

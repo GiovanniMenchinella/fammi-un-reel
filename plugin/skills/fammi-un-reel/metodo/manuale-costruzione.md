@@ -1,0 +1,38 @@
+# Manuale del movimento (per chi costruisce)
+
+- Bersaglio: movimento medio fra fotogrammi 4,4-9,8 (centro 6,8). Sotto 4 il reel sembra una presentazione.
+- La misura guarda la luminanza su un'immagine minuscola: conta superficie × contrasto che cambia. Linee sottili e oggetti piccoli quasi non pesano. Una spinta lenta della camera su un fondo uniforme cambia pochi pixel: per questo la sola camera non basta.
+- Quindi muovi MASSE: campiture grandi, ombre, fasce di luce, piani in primo piano, trame che coprono tutto il quadro.
+- Tieni sempre tre livelli sovrapposti: primario (camera o soggetto), secondario (entrate scaglionate), terziario (dettagli che reagiscono). Mai una cosa sola in movimento.
+- Durate di base (a 30 fps): spostamento e scala in entrata 12 fotogrammi (fra 6 e 24), opacità 6 solo come aiuto, sfocatura 7, uscite 13-14. Mossa media 10 fotogrammi.
+- Atterraggio: decelera. Metti il 54-72% della corsa nei primi 4 fotogrammi, poi una coda di 0,4-0,6 s. Forma tipo: 30/59/85/95% della corsa al 10/25/50/75% del tempo.
+- Uscita: accelera e finisci alla velocità massima, sul taglio. Forma tipo: 0/3/16/47% al 10/25/50/75%.
+- Derive e ambiente: lineari, sempre.
+- Rimbalzo: piccolo e tardivo, picco 1,08 al 72% del tempo su 15 fotogrammi, al massimo uno per scena. Una sola molla vera nel reel.
+- Ogni entrata usa almeno due canali che decadono insieme: spostamento + scala, o spostamento + sfocatura. Mai solo opacità.
+- Parole: partono 0,03-0,07 H sotto il loro posto. Pannelli e forme: salgono da 0,6 H sotto o sono già a metà apertura al fotogramma 0.
+- Oggetti con identità entrano da 1,4-5 volte la loro misura e scendono. Mai da zero.
+- Entrate scaglionate: fratelli (lettere, forme, righe) a 1-3 fotogrammi di distanza, con intervalli irregolari (3,2,2,2,2). Ogni mossa dura circa il doppio dell'intervallo, così le code si sovrappongono. Dai a ciascuno un'ampiezza e una coda diverse.
+- Follow-through: le parti attaccate (code, capelli, nastri, ombre, scritte) partono 2-4 fotogrammi dopo il corpo, si fermano 4-8 fotogrammi dopo, superano il punto del 3-8% e tornano.
+- Anticipazione sulle mosse chiave: 3 fotogrammi di contro-movimento, oppure 0,1 s di fermo prima del gesto.
+- Respiro su tutto ciò che sta fermo: scala ±0,5-1% su cicli di 2-4 s, deriva 1-3 px per fotogramma, rotazione ±1-2°. Ogni elemento ha la sua fase.
+- Parallasse: da tre a cinque piani, ogni piano 2-2,4 volte più veloce di quello dietro. Fai attraversare il quadro da una massa grande e sfocata in primo piano. Alcuni piani non scalano.
+- Camera mai ferma: almeno 1 px per fotogramma (0,003 H).
+- Ampiezza della spinta secondo la durata: 1,25× in 6 fotogrammi, 1,4× in 12-18, 1,5× in 20-45, 2,4× solo nelle derive lente.
+- Per rivelare: scatto di un fotogramma (la scala passa al 56-77%) e poi coda decelerata di 9-18 fotogrammi.
+- Le carrellate fanno due spinte con accelerazioni diverse, mai una curva sola.
+- Frusta: 7-8 fotogrammi, picco di velocità al 25% del tempo, taglio alla velocità massima, la scena dopo riparte sulla stessa direzione.
+- Ambiente vivo negli stili illustrati: grana e carta rigenerate ogni 2 fotogrammi, contorni che vibrano di 1-2 px, sfasamento dei colori di stampa di 1-3 px che oscilla, inchiostro che si allarga, polvere, fumo, pioggia, luce che passa sul fondo.
+- Ambiente vivo negli stili piatti: griglie che derivano di 0,02 W ogni 3 s, campiture e fasce di colore che scorrono, forme geometriche che ruotano piano, una banda che spazza il quadro.
+- Le pose disegnate possono andare a passo due (12-15 fps). Camera e luce restano fluide a ogni fotogramma.
+- Transizioni: l'ultimo fotogramma di A è il primo di B (stesso oggetto, stessa posa, stessa velocità). La transizione inizia in A e finisce nei primi 2-3 fotogrammi di B.
+- Il fondo cambia con un oggetto che cresce o una banda che spazza (rampa di colore di 15-21 fotogrammi). Mai dissolvenza incrociata, mai lampo bianco.
+- Ogni scena parte già in movimento e finisce a metà movimento.
+- Tenute: mai più di 3 fotogrammi uguali di fila. Ciò che va letto può stare fermo meno di 1 s, con l'ambiente che vive intorno. Fine del reel: 0,6-1,4 s, viva.
+- Pressione: schiacciamento in 2-3 fotogrammi, il bersaglio risponde 1 fotogramma dopo, rilascio più lento.
+- Verifica prima del montaggio:
+  - foglio con un fotogramma ogni 0,5 s, più strisce a 0,2 s sulle azioni chiave;
+  - descrivi ogni fotogramma in una frase: cosa c'è, chi è il protagonista, sembrerebbe una slide?;
+  - misura il movimento scena per scena. Sotto 4: aggiungi un piano d'ambiente o ingrandisci la massa che si muove, non accelerare la camera. Sopra 10 per molti secondi: manca il respiro;
+  - controlla nessuna corsa di oltre 3 fotogrammi piatti, tenuta finale ≤1,4 s, soggetto leggibile in miniatura, testo tenuto almeno lettere ÷ 15 + 1,5 s;
+  - ai tagli, i due fotogrammi vicini condividono l'oggetto passato.

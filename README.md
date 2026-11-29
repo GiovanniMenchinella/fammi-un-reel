@@ -4,13 +4,17 @@ Reel e pubblicità verticali (1080×1920) **animati e fatti interamente in codic
 Scrivi a Claude Code «fammi un reel su …»: insieme scegliete idea, gancio, copione e stile, poi la tua Claude disegna le scene,
 mette voce, musica e suoni e ti consegna il video.
 
+Il metodo è tutto dentro il plugin: idea, gancio e copione col metodo completo di Kallaway (skill `short-virali`, che puoi usare
+anche da sola per i video che registri tu: «scrivimi il copione di un reel su …»), poi stile, voce, regia, costruzione,
+revisione e consegna. Il server di Potrai serve solo per le risorse gratis e per il Posting.
+
 Tutto gira sul tuo computer, con il tuo abbonamento Claude. Non serve una scheda video.
 
 ## Cosa serve
 
 - **Claude Code** installato: [claude.com/claude-code](https://claude.com/claude-code)
 - **Un abbonamento Claude** (Pro o Max) con cui accedi a Claude Code
-- **Un account Potrai**: i passi per fare il reel arrivano dal server di Potrai
+- **Un account Potrai**: serve per le risorse gratis dell'invito finale e per mandare il video nel Posting (il metodo per fare il reel è tutto dentro il plugin)
 - **Facoltativo: una chiave [ElevenLabs](https://elevenlabs.io)** per la voce (anche la tua voce clonata). Senza chiave puoi usare una tua registrazione.
 - Programmi sul computer: Node 20+, ffmpeg 7+, Python 3.11+, uv, git.
   Su Mac: `brew install git node ffmpeg uv python@3.12` (se non li hai, Claude te lo dice e ti chiede prima di installarli)
