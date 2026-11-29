@@ -13,5 +13,6 @@ Le librerie qui sotto NON sono copiate nel repository: `setup.sh` le scarica dai
 - **motionmaxxing** di Tejashmakwana — https://github.com/Tejashmakwana/motionmaxxing — Apache-2.0 (controlli del video finito).
 - **Caratteri**: Jost, Bricolage Grotesque, Inter Tight, Cormorant (SIL Open Font License, testo della licenza accanto a ogni file).
 - **Suoni d'ambiente** in `pacchetti/ink-wash/audio/amb/`: registrazioni Freesound CC0 (dettagli nel CREDITS del pacchetto).
+- **Trascrizioni del Feed** (installati sul tuo computer da `prepara-trascrizioni`, non copiati qui): [yt-dlp](https://github.com/yt-dlp/yt-dlp) (Unlicense), [mlx-whisper](https://github.com/ml-explore/mlx-examples) (MIT), [faster-whisper](https://github.com/SYSTRAN/faster-whisper) (MIT), modelli [Whisper](https://github.com/openai/whisper) di OpenAI (MIT), [FFmpeg](https://ffmpeg.org) (LGPL/GPL).
 
 Ogni pacchetto ha il suo file `CREDITS` con l'elenco dei suoni usati.

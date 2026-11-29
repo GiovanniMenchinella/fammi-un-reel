@@ -80,11 +80,28 @@ Per mandarlo nella tua area Potrai, pronto da programmare, scrivi:
 
 Insieme al video vengono inviati i pezzi nuovi che la tua Claude ha disegnato: li valutiamo e i migliori entrano negli aggiornamenti per tutti.
 
+## Trascrivere i video del Feed (Whisper sul tuo computer)
+
+Instagram non dà al server di Potrai i reel con la musica protetta (basta una canzone sotto), quindi nel Feed restano senza testo.
+Con il plugin li trascrive **il tuo computer**, con Whisper, e il testo va nel Feed per tutti.
+
+1. Una volta sola: scrivi `/fammi-un-reel:prepara-trascrizioni`. Claude controlla cosa hai, ti dice cosa manca e, **solo col tuo sì**,
+   installa ffmpeg, yt-dlp e Whisper (su Mac con chip Apple mlx-whisper, che è velocissimo; sugli altri computer, Windows compreso,
+   faster-whisper). Modello large-v3-turbo (ottimo per l'italiano), small se il computer ha poca memoria. Poi fa una prova.
+   Tutto va nella cartella `~/.fammi-un-reel/whisper` (per toglierlo basta cancellarla). Spazio: circa 3 GB (programmi + modello; con small circa 2 GB).
+2. Quando vuoi: scrivi `/fammi-un-reel:trascrivi-feed`. Claude prende da Potrai l'elenco dei video del tuo Feed senza testo,
+   scarica **solo l'audio** dai link pubblici, lo trascrive, manda il testo a Potrai e cancella l'audio.
+
+Da sapere: lo scaricamento parte **dal tuo computer** (non usa il tuo account Instagram né i cookie del browser), piano: qualche
+secondo fra un video e l'altro, al massimo 20 a giro, e si ferma al primo blocco di Instagram. Al massimo 50 testi al giorno.
+
 ## Aggiornare
 
 ```
 /plugin marketplace update potrai
 ```
+
+poi `/plugin update fammi-un-reel@potrai` e riapri Claude Code.
 
 oppure dal terminale:
 
