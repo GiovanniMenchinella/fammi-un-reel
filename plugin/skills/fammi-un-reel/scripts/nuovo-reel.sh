@@ -1,5 +1,5 @@
 #!/bin/sh
-# Crea il progetto di un reel da un PACCHETTO DI STILE + voce.
+# Crea il progetto di un reel da un PACCHETTO DI STILE (o, per gli stili su misura, dallo stile della libreria Lemo-Opuscar) + voce.
 #   sh nuovo-reel.sh <stile> <nome> <copione.txt> [--voce <voice_id>] [--modello <model_id>] [--voce-da <cartella>]
 # Copione: una frase per riga (ogni riga = una battuta della voce).
 # Voce: ElevenLabs con la TUA chiave (ELEVENLABS_API_KEY nell'ambiente o in ~/.fammi-un-reel/chiavi.env, mai stampata).
@@ -15,12 +15,26 @@ export PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH"
 STILE=$1; NOME=$2; COPIONE=$3; shift 3
 VOCE_DA=""; VOCE=""; MODELLO="eleven_multilingual_v2"
 while [ $# -gt 0 ]; do case "$1" in --voce-da) VOCE_DA=$2; shift 2;; --voce) VOCE=$2; shift 2;; --modello) MODELLO=$2; shift 2;; *) shift;; esac; done
+case "$STILE" in ''|*[!a-z0-9-]*) echo "nome di stile non valido: $STILE"; exit 1;; esac
 PACK="$SKILL/pacchetti/$STILE"
 [ -f "$PACK/SCHEDA.md" ] || PACK="$CONF/pacchetti/$STILE"   # pacchetti fatti da te
-[ -f "$PACK/SCHEDA.md" ] || { echo "Lo stile '$STILE' non ha un pacchetto. Pacchetti: $(ls "$SKILL/pacchetti" "$CONF/pacchetti" 2>/dev/null | grep -v : | tr '\n' ' ')"; echo "→ altri stili arrivano con gli aggiornamenti del plugin"; exit 2; }
+SU_MISURA=""
+if [ ! -f "$PACK/SCHEDA.md" ]; then
+  # stile SU MISURA: niente pacchetto, si parte dallo stile della libreria Lemo-Opuscar (STYLE.md + codice dimostrativo)
+  [ -f "$LIB/styles/$STILE/STYLE.md" ] || { echo "Lo stile '$STILE' non c'e' ne' fra i pacchetti ne' nella libreria ($LIB/styles). Rilancia setup.sh o controlla il nome nel catalogo."; exit 2; }
+  SU_MISURA=1
+fi
 PROG="$REEL_DIR/$NOME"
 [ -e "$PROG" ] && { echo "esiste gia': $PROG"; exit 1; }
-mkdir -p "$PROG"; cp -R "$PACK/." "$PROG/"; cp "$COPIONE" "$PROG/COPIONE.txt"
+if [ -n "$SU_MISURA" ]; then
+  # solo il codice dimostrativo di QUESTO stile (circa 1 MB), non tutti i demo; i film dimostrativi non si scaricano
+  [ -d "$LIB/styles/$STILE/demo" ] || LEMO_OPUSCAR_HOME="$LIB" sh "$LIB/plugin/skills/lemo-opuscar/scripts/setup.sh" demo "$STILE" >/dev/null
+  [ -d "$LIB/styles/$STILE/demo" ] || echo "! codice dimostrativo di $STILE non scaricato (offline?): si lavora col solo STYLE.md"
+  mkdir -p "$PROG/audio"; cp "$COPIONE" "$PROG/COPIONE.txt"; echo "$STILE" > "$PROG/STILE.txt"
+  cp "$SKILL/pacchetti/risograph/audio/cues.ref.json" "$PROG/audio/cues.esempio.json"   # formato dei suoni per mix.py
+else
+  mkdir -p "$PROG"; cp -R "$PACK/." "$PROG/"; cp "$COPIONE" "$PROG/COPIONE.txt"
+fi
 
 if [ -n "$VOCE_DA" ]; then
   cp "$VOCE_DA/vo.mp3" "$VOCE_DA/vo-timing.json" "$PROG/"
@@ -43,5 +57,5 @@ PY
   (cd "$W" && ELEVENLABS_API_KEY="$ELEVENLABS_API_KEY" node "$QUI/vo.mjs" --slug v)
   cp "$W/src/v/vo-timing.json" "$PROG/"; cp "$W/public/v/vo.mp3" "$PROG/"
 fi
-echo "progetto: $PROG"
+echo "progetto: $PROG${SU_MISURA:+ (stile su misura: $LIB/styles/$STILE)}"
 python3 -c "import json,sys;d=json.load(open(sys.argv[1]));print('voce: %.1f s, %d frasi, %d parole' % (d['totalSeconds'], len(d['scenes']), len(d['words'])))" "$PROG/vo-timing.json"

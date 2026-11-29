@@ -19,14 +19,23 @@
   .info h2 { margin:0 0 4px; font-size:20px; }
   .info p { margin:0 0 12px; color:var(--piano); font-size:15px; }
   .info code { display:inline-block; background:var(--bg); border:1px solid var(--linea); border-radius:8px; padding:3px 8px; font-size:14px; }
-  .presto { margin-top:32px; padding:18px; border:1px dashed var(--linea); border-radius:16px; color:var(--piano); }
-  .presto b { color:var(--testo); }
+  .sezione { font-size:26px; margin:40px 0 8px; }
+  h3 { font-size:17px; margin:28px 0 12px; color:var(--piano); text-transform:uppercase; letter-spacing:.06em; }
+  .sotto b { color:var(--testo); }
+  .piccola { grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:14px; }
+  .stile img { width:100%; aspect-ratio:16/9; object-fit:cover; display:block; background:#000; }
+  .piccola .info { padding:12px 14px 14px; }
+  .piccola .info h2 { font-size:16px; }
+  .piccola .info p { font-size:14px; margin-bottom:8px; }
+  .crediti { margin-top:36px; color:var(--piano); font-size:13px; }
+  .crediti a { color:inherit; }
 </style>
 </head>
 <body>
 <main>
   <h1>Gli stili dei tuoi reel</h1>
   <p class="sotto">Ogni reel è disegnato interamente in codice. Scegli lo stile che ti piace e dillo a Claude: «fammi un reel in stile risografia su…». Se non lo scegli, te lo chiede lui.</p>
+  <h2 class="sezione">Pronti: 3 stili collaudati</h2>
   <div class="griglia">
     <article class="stile">
       <video src="risograph.mp4" poster="risograph.jpg" autoplay muted loop playsinline></video>
@@ -41,7 +50,105 @@
       <div class="info"><h2>Inchiostro</h2><p>Pennello e acquerello su carta, paesaggi e sigilli rossi. Calmo ed elegante, per storie e riflessioni.</p><code>ink-wash</code></div>
     </article>
   </div>
-  <div class="presto"><b>Altri stili in arrivo</b> con gli aggiornamenti del plugin: pittura a olio, collage di carta, fumetto, stampa giapponese e molti altri.</div>
+  <h2 class="sezione">Su misura: 63 stili</h2>
+  <p class="sotto">Questi stili non hanno un pacchetto pronto: la tua Claude costruisce il reel partendo dallo stile della libreria Lemo-Opuscar. <b>Ci vuole più tempo, consuma di più il tuo abbonamento Claude e il risultato è meno sicuro</b> degli stili pronti. Le immagini vengono dai film dimostrativi della libreria: il tuo reel avrà lo stesso aspetto, ma la tua storia e il formato verticale.</p>
+  <h3>Film di evidenza</h3>
+  <div class="griglia piccola">
+    <article class="stile"><img src="stili/archive-lighttable.jpg" alt="" loading="lazy"><div class="info"><h2>Tavolo luminoso d&#x27;archivio</h2><p>Adatto a: storia di marchi, archivi, musei</p><code>archive-lighttable</code></div></article>
+    <article class="stile"><img src="stili/briefing-board.jpg" alt="" loading="lazy"><div class="info"><h2>Lavagna di briefing ingegneristico</h2><p>Adatto a: ingegneria, confronto di opzioni, briefing</p><code>briefing-board</code></div></article>
+    <article class="stile"><img src="stili/data-physical.jpg" alt="" loading="lazy"><div class="info"><h2>Dati fisici</h2><p>Adatto a: relazioni annuali, presentazioni agli investitori, dati energia</p><code>data-physical</code></div></article>
+    <article class="stile"><img src="stili/lidar-survey.jpg" alt="" loading="lazy"><div class="info"><h2>Rilievo LiDAR</h2><p>Adatto a: patrimonio, ambiente, rilievi del territorio</p><code>lidar-survey</code></div></article>
+    <article class="stile"><img src="stili/microscope.jpg" alt="" loading="lazy"><div class="info"><h2>Storia al microscopio</h2><p>Adatto a: biomedicina, materiali, scienza cosmetica</p><code>microscope</code></div></article>
+    <article class="stile"><img src="stili/satellite-briefing.jpg" alt="" loading="lazy"><div class="info"><h2>Briefing satellitare</h2><p>Adatto a: clima, spiegazioni di attualità, geografia</p><code>satellite-briefing</code></div></article>
+    <article class="stile"><img src="stili/teardown.jpg" alt="" loading="lazy"><div class="info"><h2>Smontaggio esploso</h2><p>Adatto a: lanci hardware, pagine prodotto, spiegazioni tecniche</p><code>teardown</code></div></article>
+    <article class="stile"><img src="stili/white-model.jpg" alt="" loading="lazy"><div class="info"><h2>Proiezione su plastico bianco</h2><p>Adatto a: urbanistica, mostre, dati urbani</p><code>white-model</code></div></article>
+  </div>
+  <h3>Grafica e tipografia</h3>
+  <div class="griglia piccola">
+    <article class="stile"><img src="stili/art-deco.jpg" alt="" loading="lazy"><div class="info"><h2>Art déco</h2><p>Adatto a: lusso e ospitalità, gala, inviti</p><code>art-deco</code></div></article>
+    <article class="stile"><img src="stili/ascii-crt.jpg" alt="" loading="lazy"><div class="info"><h2>ASCII / terminale CRT</h2><p>Adatto a: strumenti per sviluppatori, sci-fi, brand tech</p><code>ascii-crt</code></div></article>
+    <article class="stile"><img src="stili/blueprint.jpg" alt="" loading="lazy"><div class="info"><h2>Planimetria</h2><p>Adatto a: ingegneria, lanci hardware, spiegazioni tech</p><code>blueprint</code></div></article>
+    <article class="stile"><img src="stili/pictogram-motion.jpg" alt="" loading="lazy"><div class="info"><h2>Pittogrammi in movimento</h2><p>Adatto a: servizi pubblici, identità di eventi, spiegazioni con segnali</p><code>pictogram-motion</code></div></article>
+    <article class="stile"><img src="stili/spy-titles.jpg" alt="" loading="lazy"><div class="info"><h2>Titoli di spionaggio anni &#x27;60</h2><p>Adatto a: sequenze di titoli, aperture di eventi, trailer</p><code>spy-titles</code></div></article>
+    <article class="stile"><img src="stili/stained-glass.jpg" alt="" loading="lazy"><div class="info"><h2>Vetrata</h2><p>Adatto a: leggende, patrimonio, storie festive</p><code>stained-glass</code></div></article>
+  </div>
+  <h3>Cinema ed epoche</h3>
+  <div class="griglia piccola">
+    <article class="stile"><img src="stili/backrooms.jpg" alt="" loading="lazy"><div class="info"><h2>Found footage liminale</h2><p>Adatto a: horror, mistero, ARG, teaser di giochi</p><code>backrooms</code></div></article>
+    <article class="stile"><img src="stili/silent-film.jpg" alt="" loading="lazy"><div class="info"><h2>Film muto anni &#x27;20</h2><p>Adatto a: commedia, brand retrò, narrazione muta</p><code>silent-film</code></div></article>
+  </div>
+  <h3>Materiali e 3D</h3>
+  <div class="griglia piccola">
+    <article class="stile"><img src="stili/brick-toy.jpg" alt="" loading="lazy"><div class="info"><h2>Giocattolo di mattoncini</h2><p>Adatto a: giocattoli e bambini, prodotti da costruire, spazio</p><code>brick-toy</code></div></article>
+    <article class="stile"><img src="stili/desktop-flythrough.jpg" alt="" loading="lazy"><div class="info"><h2>Sorvolo della scrivania</h2><p>Adatto a: spiegazioni di app, flussi di lavoro, prodotti</p><code>desktop-flythrough</code></div></article>
+    <article class="stile"><img src="stili/glass-product.jpg" alt="" loading="lazy"><div class="info"><h2>Render di prodotto in vetro</h2><p>Adatto a: lanci di prodotto, tecnologia di consumo, bellezza</p><code>glass-product</code></div></article>
+    <article class="stile"><img src="stili/lowpoly-island.jpg" alt="" loading="lazy"><div class="info"><h2>Isola low-poly isometrica</h2><p>Adatto a: trailer di giochi, costruzione di mondi, contenuti rilassanti</p><code>lowpoly-island</code></div></article>
+    <article class="stile"><img src="stili/memphis-diorama.jpg" alt="" loading="lazy"><div class="info"><h2>Plastico Memphis</h2><p>Adatto a: hero di siti web, loop d&#x27;ambiente, stagioni</p><code>memphis-diorama</code></div></article>
+    <article class="stile"><img src="stili/paper-popup.jpg" alt="" loading="lazy"><div class="info"><h2>Libro pop-up di carta</h2><p>Adatto a: libri per bambini, trailer di giochi, film narrativi</p><code>paper-popup</code></div></article>
+    <article class="stile"><img src="stili/tilt-shift.jpg" alt="" loading="lazy"><div class="info"><h2>Tilt-shift in miniatura</h2><p>Adatto a: promozione di città, immobiliare, trasporti</p><code>tilt-shift</code></div></article>
+  </div>
+  <h3>Montaggio e documentario</h3>
+  <div class="griglia piccola">
+    <article class="stile"><img src="stili/caption-news.jpg" alt="" loading="lazy"><div class="info"><h2>Notizia con sottotitoli</h2><p>Adatto a: notizie social, spiegazioni, dati</p><code>caption-news</code></div></article>
+    <article class="stile"><img src="stili/city-symphony.jpg" alt="" loading="lazy"><div class="info"><h2>Sinfonia del tempo accelerato</h2><p>Adatto a: film sulle città, montaggi musicali, aperture</p><code>city-symphony</code></div></article>
+    <article class="stile"><img src="stili/countdown.jpg" alt="" loading="lazy"><div class="info"><h2>Conto alla rovescia in split-screen</h2><p>Adatto a: lanci, conti alla rovescia, eventi dal vivo</p><code>countdown</code></div></article>
+    <article class="stile"><img src="stili/kino-montage.jpg" alt="" loading="lazy"><div class="info"><h2>Montaggio costruttivista</h2><p>Adatto a: storie dell&#x27;industria, traguardi, impegno collettivo</p><code>kino-montage</code></div></article>
+    <article class="stile"><img src="stili/news-package.jpg" alt="" loading="lazy"><div class="info"><h2>Pacchetto notiziario tv</h2><p>Adatto a: riepiloghi di notizie, notiziari, aggiornamenti di mercato</p><code>news-package</code></div></article>
+    <article class="stile"><img src="stili/newsreel.jpg" alt="" loading="lazy"><div class="info"><h2>Cinegiornale anni &#x27;20</h2><p>Adatto a: storie storiche, mode ed epoche, anniversari</p><code>newsreel</code></div></article>
+    <article class="stile"><img src="stili/telestrator.jpg" alt="" loading="lazy"><div class="info"><h2>Telestrator sportivo</h2><p>Adatto a: analisi sportive, sintesi di partite, allenamento</p><code>telestrator</code></div></article>
+    <article class="stile"><img src="stili/visual-investigation.jpg" alt="" loading="lazy"><div class="info"><h2>Indagine visiva</h2><p>Adatto a: ricostruzioni, verifiche dei fatti, rapporti di incidente</p><code>visual-investigation</code></div></article>
+  </div>
+  <h3>Cartoon e anime</h3>
+  <div class="griglia piccola">
+    <article class="stile"><img src="stili/cel-anime-80s.jpg" alt="" loading="lazy"><div class="info"><h2>Anime anni &#x27;80 a cel</h2><p>Adatto a: video musicali, trailer di giochi, nostalgia</p><code>cel-anime-80s</code></div></article>
+    <article class="stile"><img src="stili/midcentury-toon.jpg" alt="" loading="lazy"><div class="info"><h2>Cartone anni &#x27;50</h2><p>Adatto a: guide di configurazione, centri assistenza, istruzioni</p><code>midcentury-toon</code></div></article>
+    <article class="stile"><img src="stili/rubber-hose.jpg" alt="" loading="lazy"><div class="info"><h2>Cartone anni &#x27;30 rubber hose</h2><p>Adatto a: cibo e bevande, pubblicità retrò, bambini</p><code>rubber-hose</code></div></article>
+    <article class="stile"><img src="stili/scifi-toon.jpg" alt="" loading="lazy"><div class="info"><h2>Sitcom sci-fi a cartoni</h2><p>Adatto a: commedia, brand tech, brevi social</p><code>scifi-toon</code></div></article>
+  </div>
+  <h3>Disegno a mano e pittura</h3>
+  <div class="griglia piccola">
+    <article class="stile"><img src="stili/chalkboard.jpg" alt="" loading="lazy"><div class="info"><h2>Lavagna di gesso</h2><p>Adatto a: origini delle parole, miti da sfatare, lezioni</p><code>chalkboard</code></div></article>
+    <article class="stile"><img src="stili/crayon-book.jpg" alt="" loading="lazy"><div class="info"><h2>Libro illustrato a pastello</h2><p>Adatto a: libri illustrati, storie della buonanotte, apprendimento infantile</p><code>crayon-book</code></div></article>
+    <article class="stile"><img src="stili/impasto.jpg" alt="" loading="lazy"><div class="info"><h2>Olio a impasto</h2><p>Adatto a: video musicali, arte e cultura, spot emotivi</p><code>impasto</code></div></article>
+    <article class="stile"><img src="stili/one-line.jpg" alt="" loading="lazy"><div class="info"><h2>Disegno a linea continua</h2><p>Adatto a: storie di marchi, tappe di vita, spot minimal</p><code>one-line</code></div></article>
+    <article class="stile"><img src="stili/urban-sketch.jpg" alt="" loading="lazy"><div class="info"><h2>Schizzo urbano a penna e acquerello</h2><p>Adatto a: città e viaggi, architettura, stile di vita</p><code>urban-sketch</code></div></article>
+    <article class="stile"><img src="stili/watercolor.jpg" alt="" loading="lazy"><div class="info"><h2>Pennello ad acquerello</h2><p>Adatto a: documentari naturalistici, viaggi, spiegazioni scientifiche</p><code>watercolor</code></div></article>
+    <article class="stile"><img src="stili/whiteboard.jpg" alt="" loading="lazy"><div class="info"><h2>Lavagna bianca esplicativa</h2><p>Adatto a: spiegazioni, corsi online, scienza</p><code>whiteboard</code></div></article>
+  </div>
+  <h3>Informazione e keynote</h3>
+  <div class="griglia piccola">
+    <article class="stile"><img src="stili/circuit-board.jpg" alt="" loading="lazy"><div class="info"><h2>Circuito stampato</h2><p>Adatto a: energia, catene di fornitura, dispositivi</p><code>circuit-board</code></div></article>
+    <article class="stile"><img src="stili/dark-keynote.jpg" alt="" loading="lazy"><div class="info"><h2>Keynote tech scura</h2><p>Adatto a: lanci di prodotto, SaaS, keynote</p><code>dark-keynote</code></div></article>
+    <article class="stile"><img src="stili/dataviz.jpg" alt="" loading="lazy"><div class="info"><h2>Narrazione con i dati</h2><p>Adatto a: giornalismo dei dati, report, clima e scienza</p><code>dataviz</code></div></article>
+    <article class="stile"><img src="stili/hologram-hud.jpg" alt="" loading="lazy"><div class="info"><h2>HUD olografico sci-fi</h2><p>Adatto a: approfondimenti tecnici, video di lancio, fiere</p><code>hologram-hud</code></div></article>
+    <article class="stile"><img src="stili/iso-infographic.jpg" alt="" loading="lazy"><div class="info"><h2>Infografica isometrica</h2><p>Adatto a: processi, catene di fornitura, report annuali</p><code>iso-infographic</code></div></article>
+    <article class="stile"><img src="stili/isometric-picture-book.jpg" alt="" loading="lazy"><div class="info"><h2>Libro illustrato isometrico</h2><p>Adatto a: regole quotidiane, code, confronti</p><code>isometric-picture-book</code></div></article>
+    <article class="stile"><img src="stili/living-screencast.jpg" alt="" loading="lazy"><div class="info"><h2>Screencast vivente</h2><p>Adatto a: tutorial di prodotto, lanci di funzioni, onboarding</p><code>living-screencast</code></div></article>
+    <article class="stile"><img src="stili/transit-map.jpg" alt="" loading="lazy"><div class="info"><h2>Mappa della metropolitana</h2><p>Adatto a: trasporti, crescita nel tempo, reti</p><code>transit-map</code></div></article>
+  </div>
+  <h3>Stampa e incisione</h3>
+  <div class="griglia piccola">
+    <article class="stile"><img src="stili/engraving.jpg" alt="" loading="lazy"><div class="info"><h2>Incisione su rame</h2><p>Adatto a: didascalie di musei, spiegazioni scientifiche, storia di marchi</p><code>engraving</code></div></article>
+    <article class="stile"><img src="stili/halftone-dossier.jpg" alt="" loading="lazy"><div class="info"><h2>Dossier a mezzetinte</h2><p>Adatto a: umorismo, contenuti sugli animali, brevi social</p><code>halftone-dossier</code></div></article>
+    <article class="stile"><img src="stili/printed-long-take.jpg" alt="" loading="lazy"><div class="info"><h2>Piano sequenza stampato</h2><p>Adatto a: viaggi, fauna selvatica, paesaggi</p><code>printed-long-take</code></div></article>
+    <article class="stile"><img src="stili/silkscreen-poster.jpg" alt="" loading="lazy"><div class="info"><h2>Manifesto serigrafico di viaggio</h2><p>Adatto a: guide di destinazioni, turismo, poster di eventi</p><code>silkscreen-poster</code></div></article>
+    <article class="stile"><img src="stili/woodcut.jpg" alt="" loading="lazy"><div class="info"><h2>Xilografia</h2><p>Adatto a: racconti popolari, marchi artigianali, trailer di libri</p><code>woodcut</code></div></article>
+  </div>
+  <h3>Giochi</h3>
+  <div class="griglia piccola">
+    <article class="stile"><img src="stili/game-show.jpg" alt="" loading="lazy"><div class="info"><h2>Quiz show piatto</h2><p>Adatto a: cronologie tech, bilanci dell&#x27;anno, varietà tv</p><code>game-show</code></div></article>
+    <article class="stile"><img src="stili/hd-2d.jpg" alt="" loading="lazy"><div class="info"><h2>HD-2D</h2><p>Adatto a: trailer di giochi, fantasy, film narrativi</p><code>hd-2d</code></div></article>
+    <article class="stile"><img src="stili/microgame.jpg" alt="" loading="lazy"><div class="info"><h2>Microgioco frenetico</h2><p>Adatto a: trailer di giochi, onboarding, brevi social</p><code>microgame</code></div></article>
+    <article class="stile"><img src="stili/pixel-rpg.jpg" alt="" loading="lazy"><div class="info"><h2>RPG pixel a 16 bit</h2><p>Adatto a: trailer di giochi, riassunti, nostalgia</p><code>pixel-rpg</code></div></article>
+  </div>
+  <h3>Tradizioni dell&#x27;Asia orientale</h3>
+  <div class="griglia piccola">
+    <article class="stile"><img src="stili/paper-lantern.jpg" alt="" loading="lazy"><div class="info"><h2>Taglio di carta su lightbox</h2><p>Adatto a: viaggi, anniversari e addii, storie di luoghi</p><code>paper-lantern</code></div></article>
+    <article class="stile"><img src="stili/papercut-red.jpg" alt="" loading="lazy"><div class="info"><h2>Taglio di carta rosso</h2><p>Adatto a: capodanno lunare, auguri festivi, racconti popolari</p><code>papercut-red</code></div></article>
+    <article class="stile"><img src="stili/shadow-puppet.jpg" alt="" loading="lazy"><div class="info"><h2>Teatro d&#x27;ombre</h2><p>Adatto a: miti e folklore, patrimonio, festival</p><code>shadow-puppet</code></div></article>
+    <article class="stile"><img src="stili/ukiyoe.jpg" alt="" loading="lazy"><div class="info"><h2>Ukiyo-e</h2><p>Adatto a: viaggi, cultura giapponese, poesia</p><code>ukiyoe</code></div></article>
+  </div>
+  <p class="crediti">Immagini degli stili su misura: fotogrammi dei film dimostrativi di <a href="https://github.com/lemomo-ai/lemo-opuscar">Lemo-Opuscar</a> © LemoLab, licenza <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, rimpiccioliti. Tutti i film dimostrativi: <a href="https://lemomo-ai.github.io/lemo-opuscar/">galleria Lemo-Opuscar</a>.</p>
 </main>
 </body>
 </html>

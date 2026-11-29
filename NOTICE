@@ -8,9 +8,15 @@ The required notices follow.
 Lemo-Opuscar — https://github.com/lemomo-ai/lemo-opuscar
 The style packages in plugin/skills/fammi-un-reel/pacchetti/ (risograph,
 swiss-motion, ink-wash) are adapted and modified from the homonymous styles
-of Lemo-Opuscar. Code and guides: MIT (below). Demo films and frames of
-Lemo-Opuscar are licensed CC BY 4.0 by LemoLab
+of Lemo-Opuscar. Code and guides: MIT (below).
+The other styles ("su misura") are not copied here: setup.sh downloads the
+library from its GitHub (guides, core/ and the STYLE.md of every style), and
+nuovo-reel.sh downloads the demo source code of the chosen style only (MIT).
+Demo films of Lemo-Opuscar are licensed CC BY 4.0 by LemoLab
 (https://creativecommons.org/licenses/by/4.0/) and are NOT included here.
+The preview images in plugin/skills/fammi-un-reel/catalogo/stili/ are frames
+of the Lemo-Opuscar demo films (posters), (c) LemoLab, CC BY 4.0, resized
+(changed) by Potrai; source: https://github.com/lemomo-ai/lemo-opuscar
 The three voice tracks excluded by the Lemo-Opuscar license (Game Show Flat,
 Paper-cut Lightbox, Broadcast News Package) are not included and must not be reused.
 

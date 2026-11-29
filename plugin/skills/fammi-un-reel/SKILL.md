@@ -1,6 +1,6 @@
 ---
 name: fammi-un-reel
-description: Produce un reel/short/pubblicità verticale 1080×1920 fatto interamente in codice, in uno stile a scelta (risografia, Swiss motion, inchiostro), col metodo Potrai servito passo per passo dal server Potrai, voce con la chiave ElevenLabs dell'utente, suoni veri CC0 sul fotogramma esatto e controlli automatici prima di consegnare. Usala ogni volta che l'utente dice "fammi un reel", "reel animato", "video animato", "short in stile X", "pubblicità animata", "motion graphic", "rifai questo copione in stile …", anche senza nominare la skill, e quando dice "installa fammi-un-reel". NON per tagliare clip da video lunghi né per video generati con l'AI.
+description: Produce un reel/short/pubblicità verticale 1080×1920 fatto interamente in codice, in uno dei 66 stili della libreria Lemo-Opuscar (3 pronti: risografia, Swiss motion, inchiostro; 63 su misura), col metodo Potrai servito passo per passo dal server Potrai, voce con la chiave ElevenLabs dell'utente, suoni veri CC0 sul fotogramma esatto e controlli automatici prima di consegnare. Usala ogni volta che l'utente dice "fammi un reel", "reel animato", "video animato", "short in stile X", "pubblicità animata", "motion graphic", "rifai questo copione in stile …", anche senza nominare la skill, e quando dice "installa fammi-un-reel". NON per tagliare clip da video lunghi né per video generati con l'AI.
 ---
 
 # Fammi un reel
@@ -9,7 +9,7 @@ Rispondi nella lingua dell'utente, con parole semplici. Le scelte (idea, gancio,
 `<SKILL>` = la cartella di questo file. Serve un account Potrai: il metodo arriva dal server `potrai` (MCP) un passo alla volta.
 
 ## Prima volta (e dopo ogni aggiornamento del plugin)
-1. `sh <SKILL>/scripts/setup.sh`: controlla Node 20+, ffmpeg 7+, uv, Python e git, scarica le librerie pubbliche (Lemo-Opuscar, opus-sound-layer, motionmaxxing) e scrive `~/.fammi-un-reel/percorsi.sh`. La prima volta ci mette 10-20 minuti e usa circa 1,5 GB. Lancialo in background e intanto mostra all'utente il catalogo degli stili (`open <SKILL>/catalogo/index.html`) e parti col copione. Se mancano strumenti di sistema, mostra il comando (`brew install …` su Mac) e chiedi prima di installarli.
+1. `sh <SKILL>/scripts/setup.sh`: controlla Node 20+, ffmpeg 7+, uv, Python e git, scarica le librerie pubbliche (Lemo-Opuscar con lo STYLE.md di tutti gli stili, opus-sound-layer, motionmaxxing) e scrive `~/.fammi-un-reel/percorsi.sh`. La prima volta ci mette 10-20 minuti e usa circa 1,5 GB. Lancialo in background e intanto mostra all'utente il catalogo degli stili (`open <SKILL>/catalogo/index.html`) e parti col copione. Se mancano strumenti di sistema, mostra il comando (`brew install …` su Mac) e chiedi prima di installarli.
 2. Voce: chiave ElevenLabs dell'utente in `~/.fammi-un-reel/chiavi.env` (`ELEVENLABS_API_KEY=…`, facoltativo `VOCE_ID=…` per la sua voce, anche clonata). Fattela incollare e scrivila tu nel file: non stamparla mai e non metterla nei progetti. Senza chiave: una sua registrazione con `--voce-da`.
 3. Server Potrai: se le funzioni `potrai` non rispondono, l'utente deve accedere col suo account Potrai (`/mcp`, poi «potrai»).
 
@@ -27,5 +27,5 @@ Il reel è dell'utente: può chiederti di cambiarlo come vuole (colori, tempi, s
 ## Regole di risparmio (valgono per ogni agente)
 - Modifiche mirate (Edit), mai riscrivere file interi del motore.
 - Fogli dei fotogrammi: 1 per giro, 8-12 fotogrammi, larghezza 216 px.
-- Non leggere STYLE.md / DIRECTOR / TECHNIQUE della libreria: basta la SCHEDA del pacchetto.
+- Stili pronti: non leggere STYLE.md / DIRECTOR / TECHNIQUE della libreria, basta la SCHEDA del pacchetto. Stili su misura: leggi solo le parti che il passo indica.
 - Lavori meccanici (cue suoni, sottotitoli, controlli) = script del pacchetto, non ragionamento.

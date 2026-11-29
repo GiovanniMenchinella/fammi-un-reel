@@ -63,7 +63,10 @@ Poi chiedi il tuo reel:
 
 > Fammi una pubblicità di 30 secondi in stile Swiss per il mio corso di ceramica.
 
-Stili pronti: `risograph`, `swiss-motion`, `ink-wash`. Altri arrivano con gli aggiornamenti.
+Stili: **66**, tutti nel catalogo che si apre all'inizio.
+- **Pronti** (collaudati): `risograph`, `swiss-motion`, `ink-wash`.
+- **Su misura** (gli altri 63 della libreria Lemo-Opuscar): la tua Claude costruisce il reel partendo dallo stile della libreria.
+  Ci vuole più tempo, consuma di più il tuo abbonamento Claude e il risultato è meno sicuro.
 
 ## Dove trovo il video
 

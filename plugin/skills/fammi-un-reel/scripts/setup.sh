@@ -3,7 +3,7 @@
 #   sh setup.sh            controlla gli strumenti, scarica le librerie, installa i pacchetti, scrive ~/.fammi-un-reel/percorsi.sh
 #   sh setup.sh controlla  solo il controllo, non scarica niente
 # Librerie pubbliche usate (scaricate dai loro GitHub, non copiate qui):
-#   Lemo-Opuscar (MIT / CC BY 4.0)   https://github.com/lemomo-ai/lemo-opuscar        → render, campionatore musicale
+#   Lemo-Opuscar (MIT / CC BY 4.0)   https://github.com/lemomo-ai/lemo-opuscar        → render, campionatore musicale, STYLE.md dei 66 stili
 #   opus-sound-layer (MIT, suoni CC0) copia dentro il plugin (vendor/), l'originale non e' piu' su GitHub → suoni veri sul fotogramma
 #   motionmaxxing (Apache-2.0)        https://github.com/Tejashmakwana/motionmaxxing  → controlli del video finito
 # Cartelle: variabili LIB / SL / MM se gia' impostate, altrimenti cartelle esistenti trovate, altrimenti nella home.
@@ -39,13 +39,21 @@ if [ ! -f "$LIB/AGENTS.md" ]; then
   echo "↓ scarico Lemo-Opuscar in $LIB"
   git clone --quiet --depth 1 --filter=blob:none --sparse --branch main https://github.com/lemomo-ai/lemo-opuscar.git "$LIB"
 fi
+# la libreria completa SENZA i film e i codici dimostrativi: guide, core/ e lo STYLE.md di TUTTI gli stili (anche quelli
+# su misura). Il codice dimostrativo di uno stile si scarica solo quando serve (nuovo-reel.sh → setup.sh demo <stile>).
+# (prima il clone --sparse lasciava solo i file in cima: niente core/ ne' styles/ sui computer nuovi)
+if [ ! -d "$LIB/core/render" ] || [ ! -f "$LIB/styles/README.md" ]; then
+  git -C "$LIB" sparse-checkout set --no-cone '/*' '!/styles/*/demo/' '!/styleboard/' '!/docs/frames/' '!/docs/cover.jpg' '!/docs/opuscar98.jpg' '!/styles/*/poster.jpg' 2>/dev/null \
+    || git -C "$LIB" sparse-checkout disable
+  git -C "$LIB" config lemo.managed true
+fi
 LEMO_OPUSCAR_HOME="$LIB" sh "$LIB/plugin/skills/lemo-opuscar/scripts/setup.sh" >/dev/null   # aggiorna + sparse
 LEMO_OPUSCAR_HOME="$LIB" sh "$LIB/plugin/skills/lemo-opuscar/scripts/setup.sh" deps music
 # strumenti musicali usati dalle partiture dei pacchetti (~350 MB, una volta sola)
 for s in karoryfer vcsl; do
   [ -d "$LIB/core/audio/instruments/$s" ] || (cd "$LIB" && sh tools/fetch.sh instruments "$s")
 done
-echo "✓ Lemo-Opuscar: $LIB"
+echo "✓ Lemo-Opuscar: $LIB ($(ls -d "$LIB"/styles/*/STYLE.md 2>/dev/null | wc -l | tr -d ' ') stili)"
 
 # --- 3. opus-sound-layer + libreria di suoni CC0 ---
 SL=${SL:-$(trova "$HOME/opus-sound-layer" "$HOME/strumenti-esterni/opus-sound-layer")}
