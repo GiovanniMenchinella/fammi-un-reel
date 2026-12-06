@@ -4,6 +4,8 @@
 `regole-del-reel.md` e di `manuale-regia.md` (stessa cartella) con `<PROG>`, `<STILE>` e il tema sostituiti, e
 digli di seguire la parte giusta: **A** se lo stile è pronto (`risograph`, `swiss-motion`, `ink-wash` o un pacchetto
 dell'utente in `~/.fammi-un-reel/pacchetti/`), **B** se è su misura.
+Passagli anche `<SKILL>/../motionmaxxing/references/judgment.md` e `slop.md` (stessa cartella), percorsi assoluti:
+il regista li legge per trovare l'idea e per i divieti (vedi «Giudizio e divieti» in fondo).
 Quando ha finito, leggi tu `<PROG>/REGIA.md`: deve avere i tempi da-a di ogni scena (dentro la durata della voce) e
 agganciarsi alle parole esatte del copione. Se no, fagliela correggere.
 
@@ -48,3 +50,10 @@ Scrivi `<PROG>/REGIA.md`, massimo 70 righe:
    stile diventa verticale (composizione centrata, zone sicure).
 6. Pezzi da disegnare: l'elenco corto dei personaggi, oggetti e sfondi che servono (riusa quelli dell'ELENCO).
 Risposta finale: 3 righe.
+
+## Giudizio e divieti (vale per A e per B)
+Prima di scrivere l'idea leggi `motionmaxxing/references/judgment.md` (cos'è una buona idea, enfasi, tempi) e la
+parte «Never ship» e «Part 0» di `motionmaxxing/references/slop.md` (le scelte di default da evitare). Usali per
+scegliere l'idea e togliere i cliché, non per cambiare lo stile. Se una regola di motionmaxxing contrasta con lo
+stile scelto o con le regole Potrai (`regole-del-reel.md`: chiusura con Commenta "PAROLA", testo al centro, formato
+verticale, niente numeri inventati), **vincono lo stile scelto e le regole Potrai**.

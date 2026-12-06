@@ -5,7 +5,7 @@
 # Librerie pubbliche usate (scaricate dai loro GitHub, non copiate qui):
 #   Lemo-Opuscar (MIT / CC BY 4.0 / guide CC BY-NC 4.0) https://github.com/lemomo-ai/lemo-opuscar → render, campionatore musicale, STYLE.md dei 99 stili
 #   opus-sound-layer (MIT, suoni CC0) copia dentro il plugin (vendor/), l'originale non e' piu' su GitHub → suoni veri sul fotogramma
-#   motionmaxxing (Apache-2.0)        https://github.com/Tejashmakwana/motionmaxxing  → controlli del video finito
+#   motionmaxxing (Apache-2.0)        copiata nel plugin (skills/motionmaxxing)       → controlli del video finito
 # Cartelle: variabili LIB / SL / MM se gia' impostate, altrimenti cartelle esistenti trovate, altrimenti nella home.
 set -e
 CONF="$HOME/.fammi-un-reel"
@@ -67,9 +67,8 @@ fi
 echo "✓ suoni: $SL ($(ls "$SL/audio/kit" | wc -l | tr -d ' ') cartelle nel kit)"
 
 # --- 4. motionmaxxing (controlli del video finito) ---
-MM=${MM:-$(trova "$HOME/motionmaxxing")}
-[ -d "$MM/.git" ] || git clone --quiet --depth 1 https://github.com/Tejashmakwana/motionmaxxing.git "$MM"
-git -C "$MM" pull --quiet --ff-only 2>/dev/null || true
+# dalla 0.5.0 e' copiata nel plugin (skill motionmaxxing): niente piu' download
+MM=${MM:-$(cd "$QUI/../../motionmaxxing" && pwd)}
 echo "✓ controlli: $MM"
 
 # --- 5. percorsi per tutti gli script ---

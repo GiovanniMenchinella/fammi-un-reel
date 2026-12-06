@@ -14,7 +14,7 @@ quando arrivi a quel passo, non prima. Il server `potrai` (MCP) serve solo per i
 
 ## Prima volta (e dopo ogni aggiornamento del plugin)
 1. `sh <SKILL>/scripts/setup.sh`: controlla Node 20+, ffmpeg 7+, uv, Python e git, scarica le librerie pubbliche
-   (Lemo-Opuscar con lo STYLE.md di tutti gli stili, opus-sound-layer, motionmaxxing) e scrive
+   (Lemo-Opuscar con lo STYLE.md di tutti gli stili, opus-sound-layer; motionmaxxing è già nel plugin) e scrive
    `~/.fammi-un-reel/percorsi.sh`. La prima volta ci mette 10-20 minuti e usa circa 1,5 GB. Lancialo in background e
    intanto mostra all'utente il catalogo degli stili (`open <SKILL>/catalogo/index.html`) e parti col copione. Se
    mancano strumenti di sistema, mostra il comando (`brew install …` su Mac) e chiedi prima di installarli.
@@ -36,7 +36,9 @@ quando arrivi a quel passo, non prima. Il server `potrai` (MCP) serve solo per i
 | 9 | Consegna | tu con l'utente | `metodo/09-consegna.md` |
 
 Valgono sempre: `metodo/regole-del-reel.md` (formato, zone sicure, movimento, testo, suono, controlli). Gli agenti
-leggono anche `metodo/manuale-regia.md` (regia) e `metodo/manuale-costruzione.md` (costruzione).
+leggono anche `metodo/manuale-regia.md` (regia) e `metodo/manuale-costruzione.md` (costruzione). Regia e revisione
+usano anche giudizio, divieti e controlli della skill `motionmaxxing` (`<SKILL>/../motionmaxxing/`, leggi prima il
+suo `POTRAI.md`): se contrasta con lo stile scelto o con le regole Potrai, vincono lo stile e le regole Potrai.
 Obiettivo: un reel che ferma lo scroll, con una sola idea visiva forte, pulito e leggibile sul telefono.
 
 ## Flusso veloce

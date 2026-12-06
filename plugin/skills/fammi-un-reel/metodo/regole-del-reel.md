@@ -27,5 +27,9 @@ protagonista occupa ≥ 60% della larghezza utile. Nessun quadro quasi vuoto.
 **Suono:** suoni veri CC0 con opus-sound-layer (mai sintetizzati), una famiglia sonora per film, cue dai tempi del
 film, musica ~10 dB sotto la voce, un momento forte con silenzio prima, −14 LUFS.
 
+**Qualità (motionmaxxing):** la regia legge `motionmaxxing/references/judgment.md` e `slop.md` per l'idea e i
+divieti, la revisione usa i suoi controlli e i suoi occhi esterni (skill `motionmaxxing` nello stesso plugin). Se una
+sua regola contrasta con lo stile scelto o con queste regole, vincono lo stile scelto e queste regole.
+
 **Controlli prima di consegnare:** `bash ~/.fammi-un-reel/controlla.sh <video> <secondi> --audio` (G0, G2, G3,
 volume) e `. ~/.fammi-un-reel/percorsi.sh && cd "$SL" && uv run scripts/qa.py <video> --audio <PROG>/audio`.

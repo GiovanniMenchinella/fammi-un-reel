@@ -6,7 +6,8 @@ mette voce, musica e suoni e ti consegna il video.
 
 Il metodo è tutto dentro il plugin: idea, gancio e copione col metodo completo di Kallaway (skill `short-virali`, che puoi usare
 anche da sola per i video che registri tu: «scrivimi il copione di un reel su …»), poi stile, voce, regia, costruzione,
-revisione e consegna. Il server di Potrai serve solo per le risorse gratis e per il Posting.
+revisione e consegna, con il giudizio e i controlli della skill `motionmaxxing` (vedi sotto). Il server di Potrai serve solo
+per le risorse gratis e per il Posting.
 
 Tutto gira sul tuo computer, con il tuo abbonamento Claude. Non serve una scheda video.
 
@@ -84,6 +85,21 @@ Per mandarlo nella tua area Potrai, pronto da programmare, scrivi:
 
 Insieme al video vengono inviati i pezzi nuovi che la tua Claude ha disegnato: li valutiamo e i migliori entrano negli aggiornamenti per tutti.
 
+## motionmaxxing: qualità da motion designer in ogni video
+
+Dalla versione 0.5.0 il plugin contiene anche la skill **motionmaxxing** di Tejas Makwana
+([github.com/Tejashmakwana/motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing), Apache 2.0): il giudizio di un
+motion designer esperto (un'idea che appartiene solo a quel prodotto, una scena che causa la successiva, un solo punto forte
+per quadro), la lista dei cliché da non fare mai e controlli onesti sul video finito.
+
+- **In ogni reel**: la regia legge il suo giudizio e i suoi divieti per trovare l'idea, la revisione usa i suoi controlli e i
+  suoi «occhi esterni». Non devi fare niente: succede da solo.
+- **Da sola**, per promo, video di lancio e video che mostrano un prodotto: «fammi un video di lancio per …», «fammi un promo
+  del mio prodotto …».
+
+Valgono sempre le regole di Potrai (verticale 9:16, testo al centro, chiusura con Commenta "PAROLA", niente numeri inventati,
+la tua chiave della voce) e, nei reel, lo stile che hai scelto: se motionmaxxing dice altro, vincono loro.
+
 ## Trascrivere i video del Feed (Whisper sul tuo computer)
 
 Instagram non dà al server di Potrai i reel con la musica protetta (basta una canzone sotto), quindi nel Feed restano senza testo.
@@ -105,7 +121,7 @@ secondo fra un video e l'altro, al massimo 20 a giro, e si ferma al primo blocco
 /plugin marketplace update potrai
 ```
 
-poi `/plugin update fammi-un-reel@potrai` e riapri Claude Code.
+poi `/plugin update fammi-un-reel@potrai` e riapri Claude Code. Dopo l'aggiornamento la tua Claude rilancia da sola `setup.sh`.
 
 oppure dal terminale:
 

@@ -52,8 +52,13 @@ Not included in this repository: downloaded by setup.sh. Code: MIT
 the sounds used by each style package are listed in its CREDITS file.
 
 ------------------------------------------------------------------------
-motionmaxxing — https://github.com/Tejashmakwana/motionmaxxing
-Not included in this repository: downloaded by setup.sh. Apache-2.0.
+motionmaxxing — Copyright Tejas Makwana — https://github.com/Tejashmakwana/motionmaxxing
+Included in plugin/skills/motionmaxxing under the Apache License 2.0 (its LICENSE
+and original NOTICE are in that folder). Modified by Potrai: POTRAI.md and a note
+at the top of SKILL.md added; docs/, README.md and install.sh left out.
+Bundled third-party components keep their own licenses (see that NOTICE):
+GSAP 3.12.5 (GreenSock Standard "No Charge" License, not open source),
+three.js r186 (MIT), opentype.js 1.3.4 (MIT), Inter font (SIL OFL 1.1).
 
 ------------------------------------------------------------------------
 Fonts (SIL Open Font License 1.1, license text next to each font file):
