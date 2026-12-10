@@ -39,8 +39,13 @@ Chi usa questa skill è un creator di Potrai, collegato al server MCP `potrai` (
    dedurre, tutte in un messaggio.
 2. **Invito finale sempre**: «Commenta "PAROLA"» con la **PAROLA FRA VIRGOLETTE**, legata alla risorsa gratis di
    Potrai che va con questo video. Chiama `le_mie_risorse` e scegli con l'utente quella più vicina al tema, usando
-   la SUA parola (es. «Se vuoi [la risorsa], commenta "PAROLA" e te la mando»). Se il video esce solo su TikTok o
-   YouTube: «trovi [la risorsa] al link in bio». Mai promettere una risorsa che non c'è.
+   la SUA parola (es. «Se vuoi [la risorsa], commenta "PAROLA" e te la mando»). **Scrivi sempre due chiusure**:
+   Instagram/Facebook «commenta "PAROLA"» (a schermo «COMMENTA "PAROLA"»), TikTok/YouTube «lo trovi gratis al link
+   in bio» (a schermo «LINK IN BIO»): su TikTok e YouTube il commento non fa partire niente. Mai promettere una
+   risorsa che non c'è.
+2b. **Il gancio annuncia la risorsa gratis** (10/12/2026): la risorsa si sceglie PRIMA dei ganci; entro 3 secondi il
+   parlato la nomina («Te li regalo, ma prima…»), l'immagine mostra la risorsa vera, il testo a schermo dice risorsa
+   + gratis. «Commenta» / «link in bio» NON nel gancio: solo in chiusura. Nel corpo 2-3 pezzi presi dalla risorsa.
 3. **Mai inventare numeri, clienti o risultati.** Le ipotesi si dichiarano come ipotesi. Niente marchi di altri.
 4. **Il copione si mostra per parti, riga per riga**: per ogni parte una riga di titolo col nome della parte
    (es. «ZONA DI AGGANCIO»), sotto le frasi parlate UNA PER RIGA, poi una riga «TESTO A SCHERMO: …» (1-4 parole,

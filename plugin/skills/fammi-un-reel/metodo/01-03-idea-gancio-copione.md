@@ -22,12 +22,21 @@ In breve, cosa deve uscire da ogni passo (il dettaglio è nella skill `short-vir
   un video che insegna).
 - 5 ganci di tipi diversi, ognuno coi 4 componenti allineati: TESTO A SCHERMO (3-6 parole), IMMAGINE (con
   movimento), PARLATO (contesto → «ma» → colpo contrario, 15-25 parole), SUONO.
+- **Il gancio annuncia la risorsa gratis** (regola Potrai, 10/12/2026): la risorsa si sceglie con l'utente fra quelle
+  di `le_mie_risorse` PRIMA dei ganci. Ogni gancio, oltre a fermare lo scroll, fa capire entro 3 secondi che c'è una
+  cosa concreta da prendere gratis: il PARLATO la nomina («Questi sono 20 formati che funzionano sempre. Te li
+  regalo, ma prima…»), l'IMMAGINE mostra la risorsa vera (il foglio, il modello, la lista), il TESTO A SCHERMO dice
+  risorsa + gratis («20 FORMATI PRONTI — GRATIS»). «Commenta» e «link in bio» NON vanno nel gancio: solo alla fine.
 - Mostrali NUMERATI, indica il tuo preferito in una riga e lascia scegliere l'utente (o mescolarli).
 
 ## 3 · Copione e invito finale
 - 45-60 secondi (in italiano circa 110-150 parole parlate), nelle 9 parti, partendo dal gancio scelto.
-- Invito finale sempre: «Commenta "PAROLA"» con la **parola FRA VIRGOLETTE** della risorsa scelta con l'utente fra
-  quelle di `le_mie_risorse`. Mai promettere una risorsa che non c'è.
+- Nel corpo mostra 2-3 pezzi presi DALLA risorsa: chi guarda vede che vale e vuole il resto.
+- **Due chiusure, sempre** (il commento fa partire il messaggio solo su Instagram e Facebook):
+  - Instagram / Facebook: «…commenta "PAROLA" e te lo mando in privato» + TESTO A SCHERMO «COMMENTA "PAROLA"»;
+  - TikTok / YouTube: «…lo trovi gratis al link in bio» + TESTO A SCHERMO «LINK IN BIO».
+  La **parola FRA VIRGOLETTE** è quella della risorsa scelta con l'utente fra quelle di `le_mie_risorse`. Mai
+  promettere una risorsa che non c'è.
 - Mai inventare numeri, clienti o risultati. Niente marchi di altri.
 - Mostralo **per parti, riga per riga**: titolo della parte, sotto le frasi parlate UNA PER RIGA, poi
   «TESTO A SCHERMO: …» e «IMMAGINE: …»; in fondo «PAROLA: …». Chiedi l'ok e correggi finché dice ok.
