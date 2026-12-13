@@ -1,8 +1,10 @@
 #!/bin/sh
 # Crea il progetto di un reel da un PACCHETTO DI STILE (o, per gli stili su misura, dallo stile della libreria Lemo-Opuscar) + voce.
-#   sh nuovo-reel.sh <stile> <nome> <copione.txt> [--voce <voice_id>] [--modello <model_id>] [--voce-da <cartella>]
+#   sh nuovo-reel.sh <stile> <nome> <copione.txt> [--voce <voice_id>] [--modello <model_id>] [--voce-da <cartella>] [--lingua en]
 # Copione: una frase per riga (ogni riga = una battuta della voce).
 # Voce: ElevenLabs con la TUA chiave (ELEVENLABS_API_KEY nell'ambiente o in ~/.fammi-un-reel/chiavi.env, mai stampata).
+#   --lingua en: copione in INGLESE -> voce GRATIS sul tuo computer con Voicebox + Kokoro (voce-gratis.mjs), niente chiave.
+#     Con --lingua en, --voce e' il nome di una voce inglese (es. Heart, Adam, Michael; elenco: node voce-gratis.mjs --voci).
 #   --voce-da <cartella>: usa vo.mp3 + vo-timing.json gia' fatti (per esempio una tua registrazione allineata).
 # Uscita: $REEL_DIR/<nome>/  (predefinito ~/Downloads/reel/<nome>/)
 set -e
@@ -11,10 +13,10 @@ CONF="$HOME/.fammi-un-reel"
 [ -f "$CONF/percorsi.sh" ] || { echo "Prima l'installazione: sh \"$QUI/setup.sh\""; exit 1; }
 . "$CONF/percorsi.sh"
 export PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH"
-[ $# -ge 3 ] || { echo "uso: nuovo-reel.sh <stile> <nome> <copione.txt> [--voce id] [--modello id] [--voce-da dir]"; exit 1; }
+[ $# -ge 3 ] || { echo "uso: nuovo-reel.sh <stile> <nome> <copione.txt> [--voce id] [--modello id] [--voce-da dir] [--lingua en]"; exit 1; }
 STILE=$1; NOME=$2; COPIONE=$3; shift 3
-VOCE_DA=""; VOCE=""; MODELLO="eleven_multilingual_v2"
-while [ $# -gt 0 ]; do case "$1" in --voce-da) VOCE_DA=$2; shift 2;; --voce) VOCE=$2; shift 2;; --modello) MODELLO=$2; shift 2;; *) shift;; esac; done
+VOCE_DA=""; VOCE=""; MODELLO="eleven_multilingual_v2"; LINGUA=""
+while [ $# -gt 0 ]; do case "$1" in --voce-da) VOCE_DA=$2; shift 2;; --voce) VOCE=$2; shift 2;; --modello) MODELLO=$2; shift 2;; --lingua) LINGUA=$2; shift 2;; *) shift;; esac; done
 case "$STILE" in ''|*[!a-z0-9-]*) echo "nome di stile non valido: $STILE"; exit 1;; esac
 PACK="$SKILL/pacchetti/$STILE"
 [ -f "$PACK/SCHEDA.md" ] || PACK="$CONF/pacchetti/$STILE"   # pacchetti fatti da te
@@ -38,6 +40,11 @@ fi
 
 if [ -n "$VOCE_DA" ]; then
   cp "$VOCE_DA/vo.mp3" "$VOCE_DA/vo-timing.json" "$PROG/"
+elif [ "$LINGUA" = en ]; then
+  # copione inglese: voce gratis sul computer (Voicebox + Kokoro), stessi file e stessi tempi della voce ElevenLabs
+  W="$PROG/.voce"; mkdir -p "$W"
+  node "$QUI/voce-gratis.mjs" "$COPIONE" "$W" ${VOCE:+--voce "$VOCE"} || { rm -rf "$PROG"; exit 1; }
+  cp "$W/vo-timing.json" "$W/vo.mp3" "$PROG/"
 else
   # chiave e voce: ambiente, poi chiavi.env (la chiave non viene mai scritta nel progetto)
   [ -f "$CONF/chiavi.env" ] && { set -a; . "$CONF/chiavi.env"; set +a; }

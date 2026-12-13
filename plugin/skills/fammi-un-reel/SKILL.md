@@ -1,6 +1,6 @@
 ---
 name: fammi-un-reel
-description: Produce un reel/short/pubblicità verticale 1080×1920 fatto interamente in codice, in uno dei 99 stili della libreria Lemo-Opuscar (3 pronti: risografia, Swiss motion, inchiostro; 96 su misura), col metodo Potrai tutto dentro il plugin (idea, gancio e copione col metodo completo di Kallaway della skill short-virali, poi stile, voce, regia, costruzione, revisione e consegna), voce con la chiave ElevenLabs dell'utente, suoni veri CC0 sul fotogramma esatto e controlli automatici prima di consegnare. Usala ogni volta che l'utente dice "fammi un reel", "reel animato", "video animato", "short in stile X", "pubblicità animata", "motion graphic", "rifai questo copione in stile …", anche senza nominare la skill, e quando dice "installa fammi-un-reel". NON per tagliare clip da video lunghi né per video generati con l'AI.
+description: Produce un reel/short/pubblicità verticale 1080×1920 fatto interamente in codice, in uno dei 99 stili della libreria Lemo-Opuscar (3 pronti: risografia, Swiss motion, inchiostro; 96 su misura), col metodo Potrai tutto dentro il plugin (idea, gancio e copione col metodo completo di Kallaway della skill short-virali, poi stile, voce, regia, costruzione, revisione e consegna), voce con la chiave ElevenLabs dell'utente (copioni in inglese: voce gratis sul suo computer con Voicebox), suoni veri CC0 sul fotogramma esatto e controlli automatici prima di consegnare. Usala ogni volta che l'utente dice "fammi un reel", "reel animato", "video animato", "short in stile X", "pubblicità animata", "motion graphic", "rifai questo copione in stile …", anche senza nominare la skill, e quando dice "installa fammi-un-reel". NON per tagliare clip da video lunghi né per video generati con l'AI.
 ---
 
 # Fammi un reel
@@ -21,6 +21,8 @@ quando arrivi a quel passo, non prima. Il server `potrai` (MCP) serve solo per i
 2. Voce: chiave ElevenLabs dell'utente in `~/.fammi-un-reel/chiavi.env` (`ELEVENLABS_API_KEY=…`, facoltativo
    `VOCE_ID=…` per la sua voce, anche clonata). Fattela incollare e scrivila tu nel file: non stamparla mai e non
    metterla nei progetti. Senza chiave: una sua registrazione con `--voce-da`.
+   **Copioni in inglese**: voce GRATIS sul suo computer con Voicebox (niente chiave): `nuovo-reel.sh … --lingua en`,
+   dettagli al passo 4. Non serve prepararla prima: lo script la avvia, scarica la voce e spiega cosa fare se manca.
 3. Server Potrai: se le funzioni `potrai` non rispondono, l'utente deve accedere col suo account Potrai (`/mcp`, poi
    «potrai»).
 

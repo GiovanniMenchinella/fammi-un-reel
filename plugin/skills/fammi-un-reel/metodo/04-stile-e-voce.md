@@ -17,6 +17,16 @@
    `sh <SKILL>/scripts/nuovo-reel.sh <stile> <nome> <copione.txt>` (voce dell'utente se ha VOCE_ID; con `--voce-da`
    se ha una sua registrazione). Vale per tutti i 99 stili: per uno stile su misura lo script prepara la cartella e
    scarica il codice dimostrativo dello stile. Lo script stampa la cartella del progetto (`<PROG>`).
+   **Copione in INGLESE** → aggiungi `--lingua en`: la voce si fa GRATIS sul computer dell'utente con Voicebox (voce
+   Kokoro), senza chiave ElevenLabs (stessi file `vo.mp3` e `vo-timing.json`, stessi tempi). La prima volta dillo una
+   volta sola: «La voce inglese la faccio gratis sul tuo computer, con un programma gratuito (Voicebox).» Voce
+   predefinita: «Potrai Teacher» (donna, americana). Se vuole un'altra voce (uomo, accento inglese…) fagli scegliere un
+   nome dall'elenco `node <SKILL>/scripts/voce-gratis.mjs --voci` e passalo con `--voce <Nome>` (es. `--voce Michael`);
+   se la vuole sempre, scrivi `VOCE_INGLESE=<id>` in `~/.fammi-un-reel/chiavi.env`. Se Voicebox non è installato lo
+   script si ferma e spiega come installarlo (voicebox.sh, Mac con chip Apple o Windows): riportalo all'utente con
+   parole semplici e riprova quando dice «fatto». La prima volta scarica la voce (circa 350 MB). Solo se l'utente
+   chiede espressamente la sua voce ElevenLabs anche in inglese, togli `--lingua en`. Copioni in italiano: niente
+   cambia (ElevenLabs).
    Se risponde che lo stile non c'è, o il catalogo mostra pochi stili, il plugin è vecchio: chiedi il permesso e
    aggiornalo (`claude plugin marketplace update potrai` e `claude plugin update fammi-un-reel@potrai`), poi digli
    di chiudere e riaprire Claude Code e rilancia `sh <SKILL>/scripts/setup.sh`.

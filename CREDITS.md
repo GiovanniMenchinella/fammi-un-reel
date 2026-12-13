@@ -18,5 +18,6 @@ Le librerie qui sotto NON sono copiate nel repository (salvo dove è scritto): `
 - **Caratteri**: Jost, Bricolage Grotesque, Inter Tight, Cormorant (SIL Open Font License, testo della licenza accanto a ogni file).
 - **Suoni d'ambiente** in `pacchetti/ink-wash/audio/amb/`: registrazioni Freesound CC0 (dettagli nel CREDITS del pacchetto).
 - **Trascrizioni del Feed** (installati sul tuo computer da `prepara-trascrizioni`, non copiati qui): [yt-dlp](https://github.com/yt-dlp/yt-dlp) (Unlicense), [mlx-whisper](https://github.com/ml-explore/mlx-examples) (MIT), [faster-whisper](https://github.com/SYSTRAN/faster-whisper) (MIT), modelli [Whisper](https://github.com/openai/whisper) di OpenAI (MIT), [FFmpeg](https://ffmpeg.org) (LGPL/GPL).
+- **Voce inglese gratis** (installati sul tuo computer, non copiati qui): [Voicebox](https://github.com/jamiepine/voicebox) di Jamie Pine (MIT) con la voce [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache-2.0, uso commerciale permesso).
 
 Ogni pacchetto ha il suo file `CREDITS` con l'elenco dei suoni usati.

@@ -95,4 +95,10 @@ else
   echo "    VOCE_ID=...        (facoltativo: la tua voce, anche clonata)"
   echo "  oppure usa la tua registrazione con --voce-da (vedi SKILL.md)."
 fi
+# voce inglese gratis (Voicebox sul computer): solo un avviso, si prepara da sola al primo reel in inglese
+if curl -s -m 3 http://127.0.0.1:17493/health >/dev/null 2>&1 || [ -d /Applications/Voicebox.app ]; then
+  echo "✓ voce inglese gratis (Voicebox) presente"
+else
+  echo "· per i reel in inglese la voce e' gratis con Voicebox (https://voicebox.sh): si installa quando serve"
+fi
 echo "PRONTO"

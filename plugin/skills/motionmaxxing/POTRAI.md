@@ -26,7 +26,9 @@ sempre 1080×1920: composizione centrata e zone sicure di `../fammi-un-reel/meto
    facoltativo `VOCE_ID=…`). Prima di `scripts/voice.py` caricala nell'ambiente, senza mai stamparla:
    `set -a; . ~/.fammi-un-reel/chiavi.env; set +a` (oppure la variabile `ELEVENLABS_API_KEY` già impostata dal
    creator). Mai scriverla nei progetti o nei file `.env` della cartella del film. Senza chiave: niente voce, dillo
-   in una riga (o una registrazione del creator).
+   in una riga (o una registrazione del creator). **Copione in inglese**: voce gratis sul computer del creator con
+   Voicebox, `node ../fammi-un-reel/scripts/voce-gratis.mjs <copione.txt> <cartella> [--voce Nome]` (una frase per
+   riga; scrive `vo.mp3`, `vo/SNN.wav` a -16 LUFS e i tempi delle parole in `vo-timing.json`), niente chiave.
 6. **Immagini generate (`scripts/imagegen.py`) solo se il creator lo chiede.** Di base tutto è fatto in codice.
 7. **Niente marchi, persone reali o aziende** che non siano del creator; interfacce mai inventate.
 8. **Consegna con gli strumenti di Potrai** (server `potrai`), come al passo 9 di `fammi-un-reel`

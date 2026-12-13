@@ -16,7 +16,8 @@ Tutto gira sul tuo computer, con il tuo abbonamento Claude. Non serve una scheda
 - **Claude Code** installato: [claude.com/claude-code](https://claude.com/claude-code)
 - **Un abbonamento Claude** (Pro o Max) con cui accedi a Claude Code
 - **Un account Potrai**: serve per le risorse gratis dell'invito finale e per mandare il video nel Posting (il metodo per fare il reel è tutto dentro il plugin)
-- **Facoltativo: una chiave [ElevenLabs](https://elevenlabs.io)** per la voce (anche la tua voce clonata). Senza chiave puoi usare una tua registrazione.
+- **Facoltativo: una chiave [ElevenLabs](https://elevenlabs.io)** per la voce in italiano (anche la tua voce clonata). Senza chiave puoi usare una tua registrazione.
+- **Per i reel in inglese: [Voicebox](https://voicebox.sh)**, gratis, fa la voce sul tuo computer (vedi «Voce inglese gratis» qui sotto).
 - Programmi sul computer: Node 20+, ffmpeg 7+, Python 3.11+, uv, git.
   Su Mac: `brew install git node ffmpeg uv python@3.12` (se non li hai, Claude te lo dice e ti chiede prima di installarli)
 - Circa 1,5 GB liberi
@@ -72,6 +73,21 @@ Stili: **99**, tutti nel catalogo che si apre all'inizio.
 - **Pronti** (collaudati): `risograph`, `swiss-motion`, `ink-wash`.
 - **Su misura** (gli altri 96 della libreria Lemo-Opuscar): la tua Claude costruisce il reel partendo dallo stile della libreria.
   Ci vuole più tempo, consuma di più il tuo abbonamento Claude e il risultato è meno sicuro.
+
+## Voce inglese gratis (sul tuo computer)
+
+Dalla versione 0.6.0, se il copione è **in inglese** la voce si fa **gratis sul tuo computer** con
+[Voicebox](https://voicebox.sh) (open source, MIT) e la voce Kokoro (uso commerciale permesso). Niente chiave, niente costi,
+non serve una scheda video. I copioni in italiano continuano con ElevenLabs come prima.
+
+1. Una volta sola: vai su [voicebox.sh](https://voicebox.sh) (oppure
+   [github.com/jamiepine/voicebox/releases](https://github.com/jamiepine/voicebox/releases)) e scarica la versione per il
+   tuo computer: **Mac con chip Apple** (M1, M2, M3, M4…) il file `.dmg`, trascina Voicebox in Applicazioni; **Windows** il
+   file `.msi`. Aprilo una volta.
+2. Fai il tuo reel in inglese come sempre. La prima volta la tua Claude apre Voicebox da sola, scarica la voce (circa 350 MB)
+   e crea la voce «Potrai Teacher» (donna, americana).
+3. Vuoi un'altra voce (uomo, accento inglese…)? Chiedilo: «usa una voce maschile». Elenco:
+   `node <plugin>/skills/fammi-un-reel/scripts/voce-gratis.mjs --voci`.
 
 ## Dove trovo il video
 
